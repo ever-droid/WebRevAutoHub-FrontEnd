@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Mechanic</title>
+
+    <link rel="stylesheet" href="css/style2.css">
+
+    <style>
+
+        body{
+            background-color: #f4f4f4;
+            font-family: Arial, sans-serif;
+        }
+
+        .container{
+            width: 400px;
+            margin: 60px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input,
+        select{
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button{
+            width: 100%;
+            padding: 12px;
+            background-color: orange;
+            color: #111827;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        button:hover{
+            background-color: #e65c00;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Register Mechanic</h2>
+
+        <input type="text"
+               id="fullName"
+               placeholder="Mechanic Full Name">
+
+        <input type="text"
+               id="phoneNumber"
+               placeholder="Phone Number">
+
+        <input type="text"
+               id="location"
+               placeholder="Location">
+
+        <select id="specialization">
+
+            <option value="">
+                Select Specialization
+            </option>
+
+            <option value="Engine Repair">
+                Engine Repair
+            </option>
+
+            <option value="Battery Replacement">
+                Battery Replacement
+            </option>
+
+            <option value="Tire Replacement">
+                Tire Replacement
+            </option>
+
+            <option value="General Mechanic">
+                General Mechanic
+            </option>
+
+        </select>
+
+        <button onclick="registerMechanic()">
+            Register Mechanic
+        </button>
+
+    </div>
+
+    <script src="js/register-mechanic.js"></script>
+
+</body>
+</html>

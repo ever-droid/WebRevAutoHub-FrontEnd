@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RevAutoHub</title>
+    <link rel="stylesheet" href="css/style2.css">
+</head>
+
+<body>
+    <div class="top-header">
+        <div class="brand">
+            <img src="assets/icons8-car-50.png" alt="" class="logo-icon">
+            <h1>RevAutoHub</h1>
+        </div>
+    </div>
+    <!--NAVBAR-->
+    <nav class="navbar">
+        <!--Left-->
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#booking">Emergency Help</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <!--Left-->
+        <div class="leftnav-icons">
+            <div class="notification-container" onclick="checkMechanicStatus()">
+
+                <span class="notification-icon">
+                    🔔
+                </span>
+
+                <span id="notificationBadge" class="notification-badge">
+                </span>
+
+            </div>
+
+            <a href="login.html" class="login-icon">
+                👤
+            </a>
+
+        </div>
+
+
+    </nav>
+
+    <!--HERO-->
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <p class="hero-subtitle">Fast & Reliable Automotive Care</p>
+            <h1>Your Trusted Car Repair & Auto Parts Store</h1>
+            <button onclick="requestMechanic()" class="request-btn">Request Mechanic</button>
+            <div id="emergencyModal" class="modal">
+
+                <div class="modal-content">
+
+                    <span class="close" onclick="closeEmergencyPopup()">
+                        &times;
+                    </span>
+
+                    <h2 class="emergency-title">
+                        Emergency Request
+                    </h2>
+
+                    <label>Customer Name</label>
+                    <input type="text" id="customerName" placeholder="Enter your full name">
+
+                    <label>Phone Number</label>
+                    <input type="text" id="phoneNumber" placeholder="07XXXXXXXX">
+
+                    <label>Emergency Type</label>
+                    <select id="emergencyType">
+
+                        <option value="">
+                            Select emergency
+                        </option>
+
+                        <option value="Flat tyre">
+                            Flat tyre
+                        </option>
+
+                        <option value="Battery issue">
+                            Battery issue
+                        </option>
+
+                        <option value="Engine failure">
+                            Engine failure
+                        </option>
+
+                        <option value="Accident">
+                            Accident
+                        </option>
+
+                        <option value="Fuel delivery">
+                            Fuel delivery
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                    <label>Car Details</label>
+                    <input type="text" id="carDetails" placeholder="e.g Toyota Vitz, KDA 123A">
+
+                    <label>Description</label>
+                    <textarea id="description" placeholder="Describe the problem"></textarea>
+
+                    <button onclick="submitEmergencyRequest()" class="submit-btn">
+
+                        Submit Request
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+        </div>
+        <img src="assets/mechanic3.png" alt="mechanic">
+    </section>
+
+    <!--Services-->
+    <section class="Services" id="services">
+        <h2>Our Services</h2>
+
+        <div class="services">
+
+            <div class="service-card">
+                <h3>Emergency Roadside Assistance</h3>
+
+                <p>
+                    Your vehicle has broken down? No need to worry.
+                    We are here to help you anytime, anywhere.
+                </p>
+
+                <button onclick="requestMechanic()" class="service-btn">
+                    Request
+                </button>
+            </div>
+
+            <div class="service-card">
+                <h3>Automotive Products Delivery</h3>
+
+                <p>
+                    Buy automotive products from anywhere and get them
+                    delivered directly to your location quickly and safely.
+                </p>
+
+                <button class="service-btn" onclick="location.href='#products'">
+                    Shop Now
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Emergency Popup Modal -->
+
+    <div id="emergencyModal" class="modal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeEmergencyPopup()">
+                &times;
+            </span>
+
+            <h2 class="emergency-title">
+                Emergency Request
+            </h2>
+
+            <label>Customer Name</label>
+            <input type="text" id="customerName" placeholder="Enter your full name">
+
+            <label>Phone Number</label>
+            <input type="text" id="phoneNumber" placeholder="07XXXXXXXX">
+
+            <label>Emergency Type</label>
+            <select id="emergencyType">
+
+                <option value="">
+                    Select emergency
+                </option>
+
+                <option value="Flat tyre">
+                    Flat tyre
+                </option>
+
+                <option value="Battery issue">
+                    Battery issue
+                </option>
+
+                <option value="Engine failure">
+                    Engine failure
+                </option>
+
+                <option value="Accident">
+                    Accident
+                </option>
+
+                <option value="Fuel delivery">
+                    Fuel delivery
+                </option>
+
+                <option value="Other">
+                    Other
+                </option>
+
+            </select>
+
+            <label>Car Details</label>
+            <input type="text" id="carDetails" placeholder="e.g Toyota Vitz, KDA 123A">
+
+            <label>Description</label>
+            <textarea id="description" placeholder="Describe the problem"> </textarea>
+
+            <button onclick="submitEmergencyRequest()" class="submit-btn">
+
+                Submit Request
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!--PRODUCTS-->
+    <section class="section" id="products">
+        <h2>Top Automitive Products</h2>
+        <div class="Products">
+            <div class="product">
+                <img src="assets/engineoil.jpg" alt="engineoil" class="logo-product">
+                <h3>Premium Engine Oil</h3>
+                <p>ksh2,400</p>
+                <button class="buy-btn" onclick="buyProduct('Engine Oil', 2400)">Buy</button>
+            </div>
+
+            <div class="product">
+                <img src="assets/cartire.jpg" alt="CarTires" class="logo-product">
+                <h3>Car Tires</h3>
+                <p>ksh1500</p>
+                <button class="buy-btn" onclick="buyProduct('Car Tires',1)">Buy</button>
+
+            </div>
+
+            <div class="product">
+                <img src="assets/carbattery.png" alt="Car Battery" class="logo-product">
+                <h3>Car Batteries</h3>
+                <p>ksh14,000</p>
+                <button class="buy-btn" onclick="buyProduct('Batteries',1)">Buy</button>
+
+            </div>
+
+            <div class="product">
+                <img src="assets/brakingpads.png" alt="Braking Pads" class="logo-product">
+                <h3>Car Braking pads</h3>
+                <p>ksh3500</p>
+                <button class="buy-btn" onclick="buyProduct('Braking Pads',1)">Buy</button>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!--GPS FEATURE SECTTION-->
+
+    <section class="gps-section" id="booking">
+        <h2>Need Help On The Road?</h2>
+        <p>Find a mechanic near your location in seconds.</p>
+        <button onclick="requestMechanic()" class="request-btn">Request Mechanic</button>
+        <div id="emergencyModal" class="modal">
+
+            <div class="modal-content">
+
+                <span class="close" onclick="closeEmergencyPopup()">
+                    &times;
+                </span>
+
+                <h2 class="emergency-title">
+                    Emergency Request
+                </h2>
+
+                <label>Customer Name</label>
+                <input type="text" id="customerName" placeholder="Enter your full name">
+
+                <label>Phone Number</label>
+                <input type="text" id="phoneNumber" placeholder="07XXXXXXXX">
+
+                <label>Emergency Type</label>
+                <select id="emergencyType">
+
+                    <option value="">
+                        Select emergency
+                    </option>
+
+                    <option value="Flat tyre">
+                        Flat tyre
+                    </option>
+
+                    <option value="Battery issue">
+                        Battery issue
+                    </option>
+
+                    <option value="Engine failure">
+                        Engine failure
+                    </option>
+
+                    <option value="Accident">
+                        Accident
+                    </option>
+
+                    <option value="Fuel delivery">
+                        Fuel delivery
+                    </option>
+
+                    <option value="Other">
+                        Other
+                    </option>
+
+                </select>
+
+                <label>Car Details</label>
+                <input type="text" id="carDetails" placeholder="e.g Toyota Vitz, KDA 123A">
+
+                <label>Description</label>
+                <textarea id="description" placeholder="Describe the problem"></textarea>
+
+                <button onclick="submitEmergencyRequest()" class="submit-btn">
+
+                    Submit Request
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--FOOTER-->
+    <footer id="contact">
+        <p>RevAutoHub | Trusted Automotive Experts</p>
+        <p>call +254746234416</p>
+    </footer>
+
+    <script src="js/requestMechanic.js"></script>
+    <script src="js/buyProduct.js"></script>
+
+
+</body>
+
+</html>

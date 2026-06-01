@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - RevAutoHub</title>
+
+    <link rel="stylesheet" href="style2.css">
+
+    <style>
+        .admin-login-container {
+            width: 350px;
+            margin: 120px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .admin-login-container h2 {
+            margin-bottom: 20px;
+        }
+
+        .admin-login-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .admin-login-container button {
+            width: 100%;
+            padding: 12px;
+            background-color: orange;
+            color: #111827;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+        .admin-login-container button:hover {
+            background-color: #e65c00;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="admin-login-container">
+
+        <h2>Admin Login</h2>
+
+        <input type="text" id="username" placeholder="Enter Username">
+
+        <input type="password" id="password" placeholder="Enter Password">
+
+        <button onclick="adminLogin()">Login</button>
+
+    </div>
+
+    <script src="js/admin-login.js"></script>
+
+</body>
+
+</html>
